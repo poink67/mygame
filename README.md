@@ -10,4 +10,4 @@ while popitki > 0:
         if popitki > 0:
             print("Неправильно")
         else:
-            print("Попытки закончились"
+            print("Попытки закончились")
